@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>WWE</title>
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0"
+    />
+    <link type="text/css" rel="stylesheet" href="main.css" />
+  </head>
+
+  <style>
+    .titulo {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #7f28f0;
+      text-align: center;
+      text-shadow: 0 0 5px #ffffff, 0 0 10px #d45555, 0 0 15px #3333ff;
+    }
+
+    .creditos {
+      margin: 5px 0 0;
+      font-size: 1rem;
+      text-align: center;
+      color: #d51919;
+      text-shadow: 0 0 5px #d51919, 0 0 10px #f0f0f0;
+    }
+
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background-color: black;
+      border-top: 3px solid rgb(113, 128, 240);
+      box-shadow: 0 0 20px rgb(183, 121, 230);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px 0;
+      z-index: 1000;
+    }
+
+    .hud-text {
+      font-size: 1.2rem;
+      text-align: center;
+      color: #fcfcfc;
+      text-shadow: 0 0 5px #9da1ed, 0 0 10px #bd9bdf, 0 0 15px #999fea;
+    }
+  </style>
+  <body>
+      <header class="top-bar">
+    <h1 class="titulo">Ring</h1>
+    <p class="creditos">
+      Elaborado por <span class="nombre">Ximena Alcántara Omaña (23021613)</span> y 
+      <span class="nombre">Edgar Charrez Dothi (25200462)</span>
+    </p>
+  </header>
+  <!-- Mensajes de estado (ganaste / game over) -->
+<div id="game-message" aria-live="polite" style="
+  position: fixed;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2000;
+  display: none;
+  padding: 30px 40px;
+  border-radius: 12px;
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+"></div>
+
+  <div class="bottom-bar">
+    <div class="hud-text">
+      <small>Presiona WASD para moverte</small>
+      <small>o 1, 2 o 3 para probar los diferentes movimientos</small>
+    </div>
+  </div>
+
+    <!-- <div id="info">
+      <a href="https://threejs.org" target="_blank" rel="noopener"></a>
+    </div>
+
+    🔹 Importmap para usar módulos de three.js -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "../build/three.module.js",
+          "three/addons/": "./jsm/"
+        }
+      }
+    </script>
+
+    <!-- 🔹 Tu script externo -->
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
